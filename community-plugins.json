@@ -73171,13 +73171,6 @@
     "repo": "menomemo/obsidian-better-folder-notes"
   },
   {
-    "id": "second-brain-black-hole",
-    "name": "Second Brain Black Hole",
-    "author": "William Wasenmiller",
-    "description": "See your vault as a 3D black hole. Notes orbit as stars grouped by folder, tag or links, and selecting a star opens the note. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "williamwasen/second-brain-black-hole"
-  },
-  {
     "id": "motto-code-block",
     "name": "Motto Code Block",
     "author": "bugen",
